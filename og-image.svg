@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-title og-desc">
+  <title id="og-title">Janaushadhi List</title>
+  <desc id="og-desc">Search 2,453 Janaushadhi generic medicines, active salts, symptoms, and surgical items with MRP prices and drug codes.</desc>
+
+  <defs>
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+    <filter id="chip-shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Clear background -->
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect width="1200" height="630" fill="url(#dot-grid)"/>
+
+  <!-- Subtle corner shapes -->
+  <circle cx="1110" cy="95" r="240" fill="#eff6ff"/>
+  <circle cx="1030" cy="590" r="185" fill="#fff7ed"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="10" fill="url(#accent-bar)"/>
+
+  <!-- Left column: Brand, Title, Stats, Domain -->
+  <g transform="translate(80, 98)">
+    <!-- Logo mark -->
+    <rect x="0" y="0" width="68" height="68" rx="18" fill="#1d4ed8"/>
+    <path d="M34 17v34M17 34h34" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+    <circle cx="52" cy="16" r="6.5" fill="#f97316"/>
+
+    <!-- Independent pill -->
+    <rect x="86" y="18" width="132" height="32" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+    <text x="152" y="39" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#c2410c">PMBJP Catalog</text>
+
+    <!-- Main heading -->
+    <text x="0" y="156" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.2" fill="#0f172a">Janaushadhi</text>
+    <text x="0" y="226" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.2" fill="#1d4ed8">List</text>
+
+    <!-- Short subtitle -->
+    <text x="0" y="280" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="500" fill="#334155">Generic Medicine Search &amp; Price List</text>
+
+    <!-- Stats row -->
+    <g transform="translate(0, 318)">
+      <rect x="0" y="0" width="160" height="48" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="80" y="30" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2,453 Items</text>
+
+      <rect x="174" y="0" width="150" height="48" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="249" y="30" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0f172a">1,014 Salts</text>
+
+      <rect x="338" y="0" width="176" height="48" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="426" y="30" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0f172a">62 Categories</text>
+    </g>
+
+    <!-- Domain -->
+    <g transform="translate(0, 412)">
+      <circle cx="9" cy="10" r="5" fill="#f97316"/>
+      <text x="24" y="16" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#475569">janaushadhi.toolslash.com</text>
+    </g>
+  </g>
+
+  <!-- Right column: Clean UI preview mockup -->
+  <g transform="translate(690, 96)">
+    <!-- Search bar preview -->
+    <rect x="0" y="0" width="430" height="68" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" filter="url(#chip-shadow)"/>
+    <circle cx="34" cy="33" r="10" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="m41.5 40.5 6.5 6.5" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+    <text x="64" y="41" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" fill="#334155">Paracetamol</text>
+    <rect x="366" y="12" width="52" height="44" rx="11" fill="#1d4ed8"/>
+    <path d="M383 34h18m0 0-6-6m6 6-6 6" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Card 1 -->
+    <g transform="translate(0, 92)" filter="url(#card-shadow)">
+      <rect x="0" y="0" width="430" height="162" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="22" y="20" width="30" height="30" rx="8" fill="#eff6ff"/>
+      <path d="m32 40 10-10" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="62" y="24" width="56" height="22" rx="11" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.2"/>
+      <text x="90" y="39" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c2410c">Salt</text>
+      <path d="M394 24h14v20l-7-4.5-7 4.5Z" fill="#fff7ed" stroke="#c2410c" stroke-width="1.8" stroke-linejoin="round"/>
+      <text x="22" y="80" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Paracetamol Tablets IP 500 mg</text>
+      <text x="22" y="106" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="500" fill="#1d4ed8">Analgesic / Antipyretic</text>
+      <line x1="22" y1="120" x2="408" y2="120" stroke="#e2e8f0" stroke-width="1"/>
+      <text x="22" y="145" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#0f172a">₹6.56</text>
+      <text x="86" y="144" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#64748b">10&apos;s</text>
+      <rect x="358" y="128" width="50" height="24" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+      <text x="383" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#475569">#23</text>
+    </g>
+
+    <!-- Card 2 -->
+    <g transform="translate(0, 274)" filter="url(#card-shadow)">
+      <rect x="0" y="0" width="430" height="162" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="22" y="20" width="30" height="30" rx="8" fill="#eff6ff"/>
+      <path d="m32 40 10-10" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="62" y="24" width="94" height="22" rx="11" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+      <text x="109" y="39" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#1e40af">Symptom</text>
+      <text x="22" y="80" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Aceclofenac 100mg + Paracetamol</text>
+      <text x="22" y="106" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="500" fill="#1d4ed8">NSAID + Antipyretic</text>
+      <line x1="22" y1="120" x2="408" y2="120" stroke="#e2e8f0" stroke-width="1"/>
+      <text x="22" y="145" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#0f172a">₹10.32</text>
+      <text x="98" y="144" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#64748b">10&apos;s</text>
+      <rect x="364" y="128" width="44" height="24" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+      <text x="386" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#475569">#1</text>
+    </g>
+  </g>
+</svg>

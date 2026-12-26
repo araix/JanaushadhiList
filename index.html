@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+  <title>Janaushadhi List - Generic Medicine Search &amp; Price List</title>
+  <link rel="canonical" href="https://janaushadhi.toolslash.com/">
+  <meta name="description" content="Search 2,453 Janaushadhi generic medicines, active salts, symptoms, supplements, and surgical items with MRP prices, pack sizes, and drug codes.">
+  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="Janaushadhi list, Janaushadhi medicine list, Janaushadhi price list, PMBJP, generic medicine search, Jan Aushadhi Kendra, active salt lookup, medicine code, India">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Janaushadhi List">
+  <meta property="og:url" content="https://janaushadhi.toolslash.com/">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Janaushadhi List - Generic Medicine Search &amp; Price List">
+  <meta property="og:description" content="Look up 2,453 Janaushadhi generic medicines by name, active salt, symptom, condition, or drug code with MRP and pack sizes.">
+  <meta property="og:image" content="https://janaushadhi.toolslash.com/og-image.svg">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Janaushadhi List: Generic Medicine Search and Price List">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Janaushadhi List - Generic Medicine Search &amp; Price List">
+  <meta name="twitter:description" content="Look up 2,453 Janaushadhi generic medicines by name, active salt, symptom, condition, or drug code.">
+  <meta name="twitter:image" content="https://janaushadhi.toolslash.com/og-image.svg">
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preload" href="./data/products.min.json" as="fetch" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Janaushadhi List",
+        "url": "https://janaushadhi.toolslash.com/",
+        "description": "Independent searchable directory of 2,453 Janaushadhi generic medicines, supplements, vaccines, surgical consumables, and medical devices with MRP prices and drug codes.",
+        "inLanguage": "en-IN",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://janaushadhi.toolslash.com/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "name": "Janaushadhi Product List",
+        "url": "https://janaushadhi.toolslash.com/",
+        "description": "Structured list of 2,453 PMBJP Janaushadhi products with active salts, strengths, dosage forms, routes, descriptions, conditions, symptoms, and search keywords.",
+        "license": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+        "isBasedOn": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find a Janaushadhi medicine by symptom or salt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Type a generic salt such as paracetamol or metformin, a symptom such as acidity or dry cough, a condition such as diabetes, or a numeric drug code."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do some items show Unlisted price?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A total of 353 rows in the source CSV carry an MRP value of 0, meaning no price was listed in that export rather than the item being free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this medical advice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Descriptions and keywords are for reference and search only. Confirm packaging, strength, and treatment with a doctor or pharmacist."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where should I purchase these medicines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use Google Maps and search for \"janaushadhi near me\" to find a local Janaushadhi Kendra store. Janaushadhi medicines are not sold online, and stock depends on local availability."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#results-grid" class="skip-link">Skip to results</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./" class="brand" id="brand-reset" aria-label="Janaushadhi List home" data-tooltip="Reset search">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+            <path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Janaushadhi List</span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="info-btn" popovertarget="info-popover" popovertargetaction="show" aria-label="Catalog info and disclaimer">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="10" cy="10" r="7.5"/>
+            <path d="M10 9.2v4.3M10 6.5h.01"/>
+          </svg>
+        </button>
+        <div id="info-popover" popover="hint" class="info-popover" role="tooltip">
+          <strong id="info-pop-title">Janaushadhi List</strong>
+          <p id="info-pop-stats">2,453 items, 1,014 salts, 62 categories.</p>
+          <p id="info-pop-note">Independent tool using the public PMBJP list. Reference only, not medical advice. MRP 0 means unlisted in source CSV.</p>
+        </div>
+
+        <button type="button" class="icon-btn" id="open-shortlist-btn" aria-haspopup="dialog" aria-controls="shortlist-dialog" aria-label="Saved list" data-tooltip="Saved list">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 3.5h10a1 1 0 0 1 1 1V17l-6-3.5L4 17V4.5a1 1 0 0 1 1-1Z"/>
+          </svg>
+          <span class="badge-count" id="shortlist-count" hidden>0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle-btn" aria-label="Toggle color theme" data-tooltip="Theme">
+          <span class="theme-icon theme-icon-to-dark" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7Z"/>
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon-to-light" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="10" cy="10" r="3.4"/>
+              <path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M15.5 4.5l-1.1 1.1M5.6 14.4l-1.1 1.1"/>
+            </svg>
+          </span>
+          <span class="visually-hidden theme-label-to-dark">Switch to dark theme</span>
+          <span class="visually-hidden theme-label-to-light">Switch to light theme</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <section class="search-band" aria-label="Search Janaushadhi products">
+      <h1 class="visually-hidden">Janaushadhi List - Generic Medicine Search</h1>
+      <form class="search-form" id="search-form" role="search">
+        <label for="search-input" class="visually-hidden">Search salt, symptom, medicine name, or drug code</label>
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.8"/>
+            <path d="m13.5 13.5 3.7 3.7"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            name="q"
+            class="search-input"
+            placeholder=""
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+            enterkeyhint="search"
+          >
+          <button type="button" class="clear-search-btn" id="clear-search-btn" aria-label="Clear search" data-tooltip="Clear" hidden>
+            <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="m3.5 3.5 9 9m0-9-9 9"/>
+            </svg>
+          </button>
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <button type="submit" class="search-submit-btn" aria-label="Search" data-tooltip="Search">
+            <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5"/>
+            </svg>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <div class="toolbar">
+      <div class="type-pills-wrap">
+        <div class="type-pills" id="type-pills" role="group" aria-label="Product type"></div>
+      </div>
+
+      <div class="toolbar-actions">
+        <span class="count-pill" id="results-count" aria-live="polite" aria-atomic="true" data-tooltip="Matching items">...</span>
+
+        <button type="button" class="ctl-icon-btn" id="filter-toggle-btn" aria-expanded="false" aria-controls="filters-panel" aria-label="Filters" data-tooltip="Filters">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 5.5h14M6 10h8M8.5 14.5h3"/>
+          </svg>
+          <span class="badge-count mini-badge" id="active-filter-count" hidden>0</span>
+        </button>
+
+        <div class="sort-wrap" data-tooltip="Sort order">
+          <svg viewBox="0 0 18 18" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 3.5v11m0 0-2.5-2.5M6 14.5l2.5-2.5M12 14.5v-11m0 0-2.5 2.5M12 3.5l2.5 2.5"/>
+          </svg>
+          <label for="sort-select" class="visually-hidden">Sort results</label>
+          <select id="sort-select" class="sort-select">
+            <option value="relevance">Match</option>
+            <option value="name-asc">A to Z</option>
+            <option value="name-desc">Z to A</option>
+            <option value="price-asc">MRP Low</option>
+            <option value="price-desc">MRP High</option>
+            <option value="code-asc">Code</option>
+          </select>
+        </div>
+
+        <div class="view-toggle" role="group" aria-label="View layout">
+          <button type="button" class="view-btn" id="view-grid-btn" aria-pressed="true" aria-label="Card view" data-tooltip="Cards">
+            <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="5.5" height="5.5" rx="1"/>
+              <rect x="10.5" y="2" width="5.5" height="5.5" rx="1"/>
+              <rect x="2" y="10.5" width="5.5" height="5.5" rx="1"/>
+              <rect x="10.5" y="10.5" width="5.5" height="5.5" rx="1"/>
+            </svg>
+          </button>
+          <button type="button" class="view-btn" id="view-table-btn" aria-pressed="false" aria-label="Table view" data-tooltip="Table">
+            <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="filters-panel" id="filters-panel" hidden aria-label="Filters">
+      <div class="filter-field">
+        <label for="filter-group" class="visually-hidden">Category</label>
+        <select id="filter-group" class="ctl-select">
+          <option value="">Category: All</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="filter-route" class="visually-hidden">Route</label>
+        <select id="filter-route" class="ctl-select">
+          <option value="">Route: All</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="filter-form" class="visually-hidden">Dosage form</label>
+        <select id="filter-form" class="ctl-select">
+          <option value="">Form: All</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="filter-price" class="visually-hidden">Price range</label>
+        <select id="filter-price" class="ctl-select">
+          <option value="">MRP: Any</option>
+          <option value="under25">&lt; ₹25</option>
+          <option value="25to100">₹25 to ₹100</option>
+          <option value="100to500">₹100 to ₹500</option>
+          <option value="over500">&gt; ₹500</option>
+          <option value="listed">Listed only</option>
+        </select>
+      </div>
+      <label class="check-pill" data-tooltip="Show saved items only">
+        <input type="checkbox" id="filter-saved-only">
+        <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 3.5h10a1 1 0 0 1 1 1V17l-6-3.5L4 17V4.5a1 1 0 0 1 1-1Z"/>
+        </svg>
+        <span>Saved</span>
+      </label>
+      <button type="button" class="ctl-icon-btn reset-btn" id="reset-filters-btn" aria-label="Reset all filters" data-tooltip="Reset all" hidden>
+        <svg viewBox="0 0 18 18" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3.5 9a5.5 5.5 0 1 0 1.6-3.9L3.5 6.8m0-3.3v3.3h3.3"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="fallback-banner" class="info-banner" hidden></div>
+    <div id="active-filters-bar" class="active-filters-bar" hidden aria-label="Active filters"></div>
+
+    <section class="results-section" aria-label="Search results">
+      <div id="load-error" class="state-card error-card" hidden>
+        <h3>Data unavailable</h3>
+        <p id="load-error-msg">Run a local server or load <code>products.json</code>.</p>
+        <div class="error-actions">
+          <pre class="cmd-snippet"><code>python3 -m http.server 8000</code></pre>
+          <label class="primary-btn file-label">
+            <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 12V3m0 0L5.5 6.5M9 3l3.5 3.5M3 13.5v1a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-1"/>
+            </svg>
+            <span>Open JSON</span>
+            <input type="file" id="manual-file-input" accept=".json,application/json" class="visually-hidden">
+          </label>
+        </div>
+      </div>
+
+      <div id="loading-state" class="results-grid" aria-hidden="true">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+
+      <div id="empty-state" class="state-card" hidden>
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" class="empty-icon" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m16.5 16.5 4 4M8.5 11h5"/>
+        </svg>
+        <h3 id="empty-state-msg">No matches</h3>
+        <button type="button" class="primary-btn" id="empty-reset-btn">Reset</button>
+      </div>
+
+      <div id="results-grid" class="results-grid" hidden></div>
+
+      <div id="results-table-wrap" class="table-wrap" hidden>
+        <table class="results-table">
+          <caption class="visually-hidden">Matching Janaushadhi products</caption>
+          <thead>
+            <tr>
+              <th scope="col">Code</th>
+              <th scope="col">Name / Salt</th>
+              <th scope="col">Form</th>
+              <th scope="col">Pack</th>
+              <th scope="col" class="num-col">MRP</th>
+              <th scope="col" aria-label="Actions"></th>
+            </tr>
+          </thead>
+          <tbody id="results-table-body"></tbody>
+        </table>
+      </div>
+
+      <div id="pagination-wrap" class="pagination-wrap" hidden>
+        <button type="button" class="secondary-btn" id="load-more-btn">More</button>
+        <span class="pagination-info" id="pagination-info"></span>
+      </div>
+    </section>
+
+    <noscript>
+      <div class="state-card">
+        <h3>Enable JavaScript to search</h3>
+        <p><a href="./data/products.min.json">products.min.json</a> | <a href="./products.json">products.json</a></p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top-row">
+        <div class="footer-left">
+          <a href="https://janaushadhi.gov.in/product-portfolio/product-view-list" target="_blank" rel="noopener noreferrer" data-tooltip="Official PMBJP source">PMBJP</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span id="footer-count">2,453 items</span>
+        </div>
+
+        <div class="footer-links">
+          <button type="button" class="footer-toggle-btn" id="footer-cat-btn" aria-expanded="false" aria-controls="categories-panel">
+            Categories <span id="directory-count">(62)</span>
+          </button>
+          <button type="button" class="footer-toggle-btn" id="footer-faq-btn" aria-expanded="false" aria-controls="faq-panel">
+            FAQ
+          </button>
+        </div>
+      </div>
+
+      <section id="categories-panel" class="footer-panel" aria-label="Medicine categories" hidden>
+        <nav aria-label="Medicine categories" class="category-grid" id="category-directory">
+          <a class="cat-link" href="?group=Cardiovascular+System+(CVS)">Cardiovascular System (CVS)</a>
+          <a class="cat-link" href="?group=Central+Nervous+System+(CNS)">Central Nervous System (CNS)</a>
+          <a class="cat-link" href="?group=Antibiotics">Antibiotics</a>
+          <a class="cat-link" href="?group=Anti-Diabetic">Anti-Diabetic</a>
+          <a class="cat-link" href="?group=Gastrointestinal+(GIT)">Gastrointestinal (GIT)</a>
+          <a class="cat-link" href="?group=Respiratory">Respiratory</a>
+          <a class="cat-link" href="?group=Supplement%2FVitamin%2FMineral">Supplement/Vitamin/Mineral</a>
+          <a class="cat-link" href="?group=Analgesic%2FAntipyretic%2FAnti-Inflammatory">Analgesic/Antipyretic/Anti-Inflammatory</a>
+          <a class="cat-link" href="?group=Oncology">Oncology</a>
+          <a class="cat-link" href="?group=Dermatology%2FTopical%2FExternal">Dermatology/Topical/External</a>
+          <a class="cat-link" href="?group=Ophthalmic%2FOtic">Ophthalmic/Otic</a>
+          <a class="cat-link" href="?group=Surgical+%26+Medical+Consumables">Surgical &amp; Medical Consumables</a>
+        </nav>
+      </section>
+
+      <section id="faq-panel" class="footer-panel" aria-label="Frequently asked questions" hidden>
+        <div class="faq-compact">
+          <div class="faq-item">
+            <h3>How do I search by salt, symptom, or code?</h3>
+            <p>Type a generic salt, symptom, condition, alternate spelling, or numeric drug code into the search bar.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Why do some items show Unlisted price?</h3>
+            <p>353 rows in the source Janaushadhi CSV carry an MRP value of 0, meaning no price was listed in that export rather than the item being free. Confirm current pricing at a Janaushadhi Kendra.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is this medical advice?</h3>
+            <p>No. Descriptions, conditions, symptoms, and tags are for reference and search only. Confirm exact packaging, strength, and treatment with a doctor or pharmacist.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Where should I purchase these medicines?</h3>
+            <p>Use Google Maps and search for "janaushadhi near me" to find a local Janaushadhi Kendra store. Janaushadhi medicines are not sold online, and stock depends on local availability.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </footer>
+
+  <!-- Product Detail Dialog -->
+  <dialog id="detail-dialog" class="modal-dialog" closedby="any" aria-labelledby="detail-title">
+    <div class="dialog-header">
+      <div class="dialog-header-meta" id="detail-badges"></div>
+      <div class="dialog-hdr-actions">
+        <button type="button" class="icon-btn sm" id="detail-save-btn" aria-label="Save to list" aria-pressed="false" data-tooltip="Save">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 3.5h10a1 1 0 0 1 1 1V17l-6-3.5L4 17V4.5a1 1 0 0 1 1-1Z"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn sm" id="detail-share-btn" aria-label="Copy link" data-tooltip="Copy link">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8.5 11.5 11.5 8.5M7 13a3 3 0 0 1-1-5.8l2.2-2.2a3 3 0 0 1 4.2 4.2l-.7.7M13 7a3 3 0 0 1 1 5.8l-2.2 2.2a3 3 0 0 1-4.2-4.2l.7-.7"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn sm" id="detail-close-btn" aria-label="Close" data-tooltip="Close">
+          <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="m4 4 10 10M14 4 4 14"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="dialog-body">
+      <div class="dialog-title-row">
+        <h1 id="detail-title" class="detail-title">Product</h1>
+        <span class="copy-toast" id="detail-toast" role="status" aria-live="polite"></span>
+      </div>
+      <p class="detail-class" id="detail-class"></p>
+
+      <div class="detail-stats">
+        <div class="stat-box">
+          <span class="meta-label">MRP</span>
+          <span class="stat-price" id="detail-price"></span>
+        </div>
+        <div class="stat-box">
+          <span class="meta-label">Pack</span>
+          <span class="stat-val" id="detail-unit"></span>
+        </div>
+        <div class="stat-box">
+          <span class="meta-label">Code</span>
+          <button type="button" class="code-copy-btn mono" id="copy-code-btn" aria-label="Copy drug code" data-tooltip="Copy code">
+            <span id="detail-code"></span>
+            <svg viewBox="0 0 18 18" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="6" width="9" height="9" rx="1.6"/>
+              <path d="M12 6V4.6A1.6 1.6 0 0 0 10.4 3H4.6A1.6 1.6 0 0 0 3 4.6v5.8A1.6 1.6 0 0 0 4.6 12H6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <p id="detail-desc" class="detail-desc"></p>
+
+      <dl class="detail-specs" id="detail-specs"></dl>
+
+      <section class="detail-section" id="detail-salts-sec">
+        <h2 class="sec-icon-head">
+          <svg viewBox="0 0 18 18" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.5h4M8 2.5v4.2L4.2 13a1.6 1.6 0 0 0 1.4 2.5h6.8a1.6 1.6 0 0 0 1.4-2.5L10 6.7V2.5"/></svg>
+          <span>Salts</span>
+        </h2>
+        <div class="chip-list" id="detail-salts"></div>
+      </section>
+
+      <section class="detail-section" id="detail-conditions-sec">
+        <h2 class="sec-icon-head">
+          <svg viewBox="0 0 18 18" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15.2s-6-3.7-6-8a3.5 3.5 0 0 1 6-2.4A3.5 3.5 0 0 1 15 7.2c0 4.3-6 8-6 8Z"/></svg>
+          <span>Uses</span>
+        </h2>
+        <div class="chip-list" id="detail-conditions"></div>
+      </section>
+
+      <section class="detail-section" id="detail-symptoms-sec">
+        <h2 class="sec-icon-head">
+          <svg viewBox="0 0 18 18" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h3l2-4.5 3 9 2-4.5h4"/></svg>
+          <span>Symptoms</span>
+        </h2>
+        <div class="chip-list" id="detail-symptoms"></div>
+      </section>
+
+      <section class="detail-section" id="detail-keywords-sec">
+        <h2 class="sec-icon-head">
+          <svg viewBox="0 0 18 18" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5V3h5.5L15 9.5 9.5 15 3 8.5Z"/><circle cx="6.2" cy="6.2" r=".7" fill="currentColor"/></svg>
+          <span>Tags</span>
+        </h2>
+        <div class="chip-list muted" id="detail-keywords"></div>
+      </section>
+
+      <section class="detail-section" id="detail-related-sec" hidden>
+        <h2 class="sec-icon-head">
+          <svg viewBox="0 0 18 18" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h12m0 0-2.5-2.5M15 6l-2.5 2.5M15 12H3m0 0 2.5-2.5M3 12l2.5 2.5"/></svg>
+          <span>Same salt</span>
+        </h2>
+        <div class="related-list" id="detail-related"></div>
+      </section>
+    </div>
+  </dialog>
+
+  <!-- Saved List Dialog -->
+  <dialog id="shortlist-dialog" class="modal-dialog shortlist-dialog" closedby="any" aria-labelledby="shortlist-title">
+    <div class="dialog-header">
+      <h1 id="shortlist-title" class="dialog-title">Saved</h1>
+      <div class="dialog-hdr-actions">
+        <button type="button" class="icon-btn sm" id="copy-shortlist-btn" aria-label="Copy list" data-tooltip="Copy list" hidden>
+          <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="6" width="9" height="9" rx="1.6"/>
+            <path d="M12 6V4.6A1.6 1.6 0 0 0 10.4 3H4.6A1.6 1.6 0 0 0 3 4.6v5.8A1.6 1.6 0 0 0 4.6 12H6"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn sm danger-icon" id="clear-shortlist-btn" aria-label="Clear saved list" data-tooltip="Clear all" hidden>
+          <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3.5 5h11M7 5V3.5h4V5M5 5l.8 9.5h6.4L13 5"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn sm" id="shortlist-close-btn" aria-label="Close" data-tooltip="Close">
+          <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="m4 4 10 10M14 4 4 14"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="dialog-body">
+      <div class="shortlist-items" id="shortlist-items"></div>
+      <div class="shortlist-footer" id="shortlist-footer" hidden>
+        <div class="shortlist-total" id="shortlist-total"></div>
+        <span class="copy-toast" id="shortlist-toast" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating accessible tooltip (works on hover & keyboard focus across all browsers) -->
+  <div id="ui-tooltip" class="ui-tooltip" role="tooltip" hidden></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

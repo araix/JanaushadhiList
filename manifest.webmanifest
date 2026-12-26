@@ -1,0 +1,17 @@
+{
+  "name": "Janaushadhi List - Generic Medicine Search",
+  "short_name": "Janaushadhi List",
+  "description": "Search 2,453 Janaushadhi generic medicines, active salts, symptoms, and surgical items with MRP prices and drug codes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
